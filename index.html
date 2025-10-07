@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>ColorsWork BR - Gestão, Reformas e Construções</title>
+    <link rel="icon" type="image/x-icon" href="https://i.postimg.cc/wTFKNwgW/colors-work-br-transparente.png"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Lato:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root{
+            --branco:#FFFFFF;
+            --roxo:#953CCB;
+            --azul-eletrico:#452EFF;
+            --azul-profundo:#0C29CA;
+            --cinza-escuro:#333333;
+        }
+        body{font-family:'Lato',sans-serif; scroll-behavior:smooth;}
+        h1,h2,h3,h4,h5,h6{font-family:'Raleway',sans-serif;}
+        .parallax{background-attachment:fixed;background-position:center;background-repeat:no-repeat;background-size:cover;}
+        .floating-img{animation:float 6s ease-in-out infinite; box-shadow:0 10px 30px rgba(0,0,0,.15); border-radius:12px;}
+        @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-14px)}100%{transform:translateY(0)}}
+        .service-card{transition:transform .3s ease}
+        .service-card:hover{transform:translateY(-8px)}
+        .portfolio-tilt{transition:transform .5s; transform-style:preserve-3d}
+        .portfolio-tilt:hover{transform:rotateY(8deg) rotateX(4deg)}
+        .btn-primary{background-color:var(--azul-eletrico); transition:all .25s ease}
+        .btn-primary:hover{background-color:var(--azul-profundo); transform:translateY(-2px); box-shadow:0 10px 20px rgba(0,0,0,.15)}
+        .btn-secondary{background-color:var(--roxo); transition:all .25s ease}
+        .btn-secondary:hover{background-color:#7a2da9; transform:translateY(-2px); box-shadow:0 10px 20px rgba(0,0,0,.15)}
+        .no-scrollbar::-webkit-scrollbar{display:none}
+        .no-scrollbar{-ms-overflow-style:none; scrollbar-width:none}
+        .media-card{min-width:300px; max-width:340px}
+        @media (min-width:1024px){
+            .media-card{min-width:360px; max-width:380px}
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <header class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur-sm shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#inicio" class="flex items-center gap-3">
+                <img src="https://i.postimg.cc/wTFKNwgW/colors-work-br-transparente.png" alt="ColorsWork BR" class="h-12 w-auto"/>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7">
+                <a href="#inicio" class="hover:text-[var(--roxo)]">Início</a>
+                <a href="#sobre" class="hover:text-[var(--roxo)]">Sobre</a>
+                <a href="#servicos" class="hover:text-[var(--roxo)]">Serviços</a>
+                <a href="#diferenciais" class="hover:text-[var(--roxo)]">Diferenciais</a>
+                <a href="#videos" class="hover:text-[var(--roxo)]">Vídeos</a>
+                <a href="#portfolio" class="hover:text-[var(--roxo)]">Portfólio</a>
+                <a href="#depoimentos" class="hover:text-[var(--roxo)]">Depoimentos</a>
+                <a href="#contato" class="hover:text-[var(--roxo)]">Contato</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-3">
+                <a href="https://wa.me/5512992613258" target="_blank" class="btn-secondary text-white px-5 py-2 rounded-full font-bold">
+                    <i class="fab fa-whatsapp mr-2"></i> Orçamento
+                </a>
+            </div>
+
+            <button id="mobile-menu-button" class="md:hidden text-[var(--roxo)]">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-4 py-4 border-t">
+            <a href="#inicio" class="block py-2 hover:text-[var(--roxo)]">Início</a>
+            <a href="#sobre" class="block py-2 hover:text-[var(--roxo)]">Sobre</a>
+            <a href="#servicos" class="block py-2 hover:text-[var(--roxo)]">Serviços</a>
+            <a href="#diferenciais" class="block py-2 hover:text-[var(--roxo)]">Diferenciais</a>
+            <a href="#videos" class="block py-2 hover:text-[var(--roxo)]">Vídeos</a>
+            <a href="#portfolio" class="block py-2 hover:text-[var(--roxo)]">Portfólio</a>
+            <a href="#depoimentos" class="block py-2 hover:text-[var(--roxo)]">Depoimentos</a>
+            <a href="#contato" class="block py-2 hover:text-[var(--roxo)]">Contato</a>
+        </div>
+    </header>
+
+    <!-- HERO (corrigido: section relative + overlay com pointer-events-none) -->
+    <section id="inicio" class="relative pt-32 pb-24 parallax bg-center bg-cover" 
+    style="background-image:url('https://i.postimg.cc/vm6x1RJ6/Chat-GPT-Image-3-de-out-de-2025-21-35-43.png'); filter: saturate(1.2) brightness(1.1);">
+        <div class="absolute inset-0 bg-black/50 pointer-events-none"></div>
+        <div class="relative max-w-7xl mx-auto px-4 text-center text-white">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-5" data-aos="fade-up">
+                Gestão, Reformas e Construções com Qualidade e Eficiência
+            </h1>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="300" style="color: #f0f0f0;">
+                Transformamos seus projetos em realidade com compromisso, inovação e transparência.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="600">
+                <a href="https://wa.me/5512992613258" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-bold">
+                    <i class="fab fa-whatsapp mr-2"></i> Fale com um Especialista
+                </a>
+                <a href="https://www.instagram.com/colorswork_br/" target="_blank" class="btn-secondary text-white px-8 py-4 rounded-full text-lg font-bold">
+                    <i class="fab fa-instagram mr-2"></i> @colorswork_br
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <img src="https://i.postimg.cc/SRHs7MVb/Chat-GPT-Image-22-de-ago-de-2025-08-32-55.png" alt="Sobre a ColorsWork BR" class="floating-img w-full max-w-md mx-auto"/>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-[var(--azul-profundo)]">Sobre Nós</h2>
+                    <p class="text-lg mb-4">
+                        A <strong class="text-[var(--roxo)]">Empreiteira ColorsWork BR</strong> é uma empresa especializada em reformas, ampliações, pinturas, impermeabilização de telhados, aplicação de revestimentos e massas, gestão de obras e projetos arquitetônicos.
+                    </p>
+                    <p class="text-lg mb-4">
+                        Com anos de experiência no setor da construção civil, nossa missão é <em class="text-[var(--azul-profundo)]">“satisfazer necessidades reais ou imaginárias dos clientes com dedicação, amor, economia e transparência”</em>, garantindo qualidade em cada detalhe do processo.
+                    </p>
+                    <p class="text-lg mb-4">
+                        Atuamos com excelência na identificação e correção de patologias construtivas como umidade, trincas e infiltrações, oferecendo soluções técnicas eficazes e duradouras. Nossos serviços abrangem desde pequenas reformas residenciais até grandes projetos comerciais e industriais.
+                    </p>
+                    <ul class="space-y-2 text-lg">
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Atuação técnica em patologias (umidade, trincas, infiltrações)</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Serviços para residências, condomínios, indústrias</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Projetos de excelência com sustentabilidade</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Gestão completa de obras e reformas</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Equipe qualificada e equipamentos modernos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center text-[var(--azul-profundo)]" data-aos="fade-up">Nossos Serviços</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Reformas e Ampliações -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-lg border-t-4 border-[var(--roxo)]" data-aos="zoom-in">
+                    <div class="text-3xl mb-3 text-[var(--roxo)]"><i class="fas fa-home"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Reformas e Ampliações</h3>
+                    <p class="text-gray-600 mb-3">Transformamos seus espaços com reformas completas e ampliações planejadas para atender suas necessidades.</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Demolições e reestruturações</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Elétrica e hidráulica</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Pisos, revestimentos e acabamentos</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Adaptação de layouts</li>
+                    </ul>
+                </div>
+                <!-- Pintura & Revestimentos -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-lg border-t-4 border-[var(--azul-eletrico)]" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-3xl mb-3 text-[var(--azul-eletrico)]"><i class="fas fa-paint-roller"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Pintura & Revestimentos</h3>
+                    <p class="text-gray-600 mb-3">Soluções completas em pintura e revestimentos para interiores e exteriores com acabamento impecável.</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Preparação de superfícies</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Pintura decorativa e texturizada</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Revestimentos em cerâmica, porcelanato e vidro</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Aplicação de massas e texturas</li>
+                    </ul>
+                </div>
+                <!-- Gestão de Obras -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-lg border-t-4 border-[var(--roxo)]" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-3xl mb-3 text-[var(--roxo)]"><i class="fas fa-hard-hat"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Gestão de Obras</h3>
+                    <p class="text-gray-600 mb-3">Planejamento, coordenação e execução de obras com total transparência e controle de qualidade.</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Planejamento e cronograma de execução</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Controle de custos e materiais</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Supervisão técnica e segurança</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Relatórios periódicos e entregas no prazo</li>
+                    </ul>
+                </div>
+                <!-- Impermeabilização -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-lg border-t-4 border-[var(--azul-eletrico)]" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="text-3xl mb-3 text-[var(--azul-eletrico)]"><i class="fas fa-water"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Impermeabilização</h3>
+                    <p class="text-gray-600 mb-3">Proteção contra infiltrações e umidade com soluções técnicas e duradouras.</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Telhados, calhas e lajes</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Paredes e subsolos</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Aplicação de membranas e produtos específicos</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Diagnóstico e correção de infiltrações</li>
+                    </ul>
+                </div>
+                <!-- Terceirização -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-lg border-t-4 border-[var(--roxo)]" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="text-3xl mb-3 text-[var(--roxo)]"><i class="fas fa-users-cog"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Terceirização</h3>
+                    <p class="text-gray-600 mb-3">Equipes especializadas para atuar em sua obra com qualidade e eficiência.</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Mão de obra qualificada</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Flexibilidade para demandas específicas</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Redução de custos operacionais</li>
+                        <li><i class="fas fa-check text-[var(--roxo)] mr-2"></i>Responsabilidade e cumprimento de prazos</li>
+                    </ul>
+                </div>
+                <!-- Patologias Estruturais -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-lg border-t-4 border-[var(--azul-eletrico)]" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="text-3xl mb-3 text-[var(--azul-eletrico)]"><i class="fas fa-stethoscope"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Patologias Estruturais</h3>
+                    <p class="text-gray-600 mb-3">Diagnóstico técnico e soluções eficazes para problemas estruturais em edificações.</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Análise de trincas e fissuras</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Corrosão em estruturas metálicas</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Problemas de umidade e infiltrações</li>
+                        <li><i class="fas fa-check text-[var(--azul-eletrico)] mr-2"></i>Recuperação e reforço estrutural</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="diferenciais" class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center text-[var(--azul-profundo)]" data-aos="fade-up">Nossos Diferenciais</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg flex items-start gap-4" data-aos="flip-left">
+                    <div class="text-4xl text-[var(--roxo)]"><i class="far fa-clock"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Compromisso com Resultados</h3>
+                        <p class="text-gray-600">Nosso compromisso é entregar sua obra dentro do prazo combinado, garantindo organização, planejamento e execução eficiente para que você possa usufruir do resultado sem atrasos.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg flex items-start gap-4" data-aos="flip-left" data-aos-delay="100">
+                    <div class="text-4xl text-[var(--azul-eletrico)]"><i class="fas fa-user-shield"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Qualidade Garantida</h3>
+                        <p class="text-gray-600">Todos os nossos serviços seguem rigorosamente o Código de Defesa do Consumidor (CDC) e as melhores práticas do setor, oferecendo segurança e confiança em cada etapa da obra.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg flex items-start gap-4" data-aos="flip-left" data-aos-delay="200">
+                    <div class="text-4xl text-[var(--roxo)]"><i class="fas fa-seedling"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Sustentabilidade</h3>
+                        <p class="text-gray-600">Com o programa ColorsWork Eco, promovemos a gestão consciente de resíduos e a utilização de materiais sustentáveis, contribuindo para um futuro mais verde e responsável.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg flex items-start gap-4" data-aos="flip-right">
+                    <div class="text-4xl text-[var(--azul-eletrico)]"><i class="fas fa-users"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Equipe Qualificada</h3>
+                        <p class="text-gray-600">Nossa equipe é formada por profissionais certificados, experientes e constantemente treinados para garantir alta qualidade técnica, segurança e excelência em todos os serviços executados.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg flex items-start gap-4" data-aos="flip-right" data-aos-delay="100">
+                    <div class="text-4xl text-[var(--roxo)]"><i class="fas fa-comments"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Transparência Total</h3>
+                        <p class="text-gray-600">Acreditamos na comunicação clara e honesta. Mantemos você informado sobre cada detalhe do processo, desde o planejamento até a entrega final, sem surpresas desagradáveis.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg flex items-start gap-4" data-aos="flip-right" data-aos-delay="200">
+                    <div class="text-4xl text-[var(--azul-eletrico)]"><i class="fas fa-credit-card"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Condições Flexíveis</h3>
+                        <p class="text-gray-600">Oferecemos condições de pagamento adaptadas às suas necessidades, com parcelamento justo e negociação personalizada para tornar seu projeto acessível e tranquilo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="videos" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-[var(--azul-profundo)]" data-aos="fade-up">
+                Confira Nossa Galeria 
+            </h2>
+            <div class="relative">
+                <button id="prev-video" class="absolute left-0 top-1/2 -translate-y-1/2 bg-[var(--roxo)] text-white p-3 rounded-full shadow-lg -ml-4 z-10 hover:bg-[#7a2da9] transition-transform hover:scale-110">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div id="video-carousel" class="flex overflow-x-auto gap-6 scroll-smooth no-scrollbar px-4">
+                    <div class="media-card flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe class="w-full h-56" src="https://www.youtube.com/embed/zTPs3BKo6ng" title="Vídeo 1" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                    </div>
+                    <div class="media-card flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe class="w-full h-56" src="https://www.youtube.com/embed/5gdGmnEC7iY" title="Vídeo 2" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                    </div>
+                    <div class="media-card flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe class="w-full h-56" src="https://www.youtube.com/embed/X1bw4PmBY4s" title="Vídeo 3" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                    </div>
+                    <div class="media-card flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe class="w-full h-56" src="https://www.youtube.com/embed/zvmLlYzX52M" title="Vídeo 4" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                    </div>
+                    <div class="media-card flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe class="w-full h-56" src="https://www.youtube.com/embed/Rgsv_AlJ5q0" title="Vídeo 5" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                    </div>
+                    <div class="media-card flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl">
+                        <iframe class="w-full h-56" src="https://www.youtube.com/embed/Z_u4OX5TBR0" title="Vídeo 6" frameborder="0" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                    </div>
+                </div>
+                <button id="next-video" class="absolute right-0 top-1/2 -translate-y-1/2 bg-[var(--azul-eletrico)] text-white p-3 rounded-full shadow-lg -mr-4 z-10 hover:bg-[var(--azul-profundo)] transition-transform hover:scale-110">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-[var(--azul-profundo)]" data-aos="fade-up">
+                Confira Nossos Trabalhos
+            </h2>
+            <div class="relative">
+                <button id="prev-portfolio" class="absolute left-0 top-1/2 -translate-y-1/2 bg-[var(--roxo)] text-white p-3 rounded-full shadow-lg -ml-4 z-10 hover:bg-[#7a2da9] transition-transform hover:scale-110">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div id="portfolio-carousel" class="flex overflow-x-auto gap-6 scroll-smooth no-scrollbar px-4">
+                    <script>
+                        const portImages = [
+                            "76H4F0nt","xCfQwM3s","SsS4BCfg","76H4F0nm","xCfQwM3g","C1h03ksN",
+                            "tTqbKWNd","gJzpC8HV","0QkvTD0D","bJyP7k9n","NMst3mk2","MT6wCVmn",
+                            "504JhLSj","C1h03ks5","yd1KMcy8","wvqzCLQT","q7X0Djy3","xdyYptMN",
+                            "Bvcs7MHL","mrNRp8Cc","0NdxXcDr","5tq1KnLy","fbjZqBmb","Xvc31Qdj",
+                            "Bvcs7MH6","7LMDtm0P","7LMDtm0q"
+                        ];
+                        const colors = ['border-[var(--roxo)]','border-[var(--azul-eletrico)]','border-[var(--azul-profundo)]'];
+                        portImages.forEach((img,i)=>{
+                            const colorIndex = i % 3;
+                            document.write(`
+                            <div class="media-card portfolio-tilt flex-shrink-0 rounded-2xl overflow-hidden shadow-2xl bg-white ${colors[colorIndex]} border-4">
+                                <img src="https://i.postimg.cc/${img}/Whats-App-Image-2025-09-30-at-14-50-21-1.jpg" alt="Obra Realizada ${i+1}" class="w-full h-64 object-cover">
+                                <div class="p-4">
+                                    <h3 class="font-bold text-lg">Obra Realizada</h3>
+                                    <p class="text-gray-600 text-sm">ColorsWork BR</p>
+                                </div>
+                            </div>`);
+                        });
+                    </script>
+                </div>
+                <button id="next-portfolio" class="absolute right-0 top-1/2 -translate-y-1/2 bg-[var(--azul-eletrico)] text-white p-3 rounded-full shadow-lg -mr-4 z-10 hover:bg-[var(--azul-profundo)] transition-transform hover:scale-110">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="py-24 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-[var(--azul-profundo)]" data-aos="fade-up">
+                O que Dizem Sobre Nosso Trabalho
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="zoom-in">
+                    <div class="flex items-center mb-4">
+                        <div class="w-14 h-14 bg-gradient-to-r from-[var(--roxo)] to-[var(--azul-eletrico)] rounded-full mr-4 flex items-center justify-center text-white font-bold">CS</div>
+                        <div>
+                            <h4 class="font-bold">Carlos Silva</h4>
+                            <p class="text-gray-600 text-sm">Reforma Residencial</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"A ColorsWork transformou minha casa com capricho e prazo em dia. Recomendo!"</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-14 h-14 bg-gradient-to-r from-[var(--azul-eletrico)] to-[var(--azul-profundo)] rounded-full mr-4 flex items-center justify-center text-white font-bold">MR</div>
+                        <div>
+                            <h4 class="font-bold">Maria Rodrigues</h4>
+                            <p class="text-gray-600 text-sm">Condomínio Residencial</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Profissionais dedicados e transparentes. Entregaram tudo conforme o contrato."</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="flex items-center mb-4">
+                        <div class="w-14 h-14 bg-gradient-to-r from-[var(--roxo)] to-[var(--azul-profundo)] rounded-full mr-4 flex items-center justify-center text-white font-bold">JS</div>
+                        <div>
+                            <h4 class="font-bold">João Santos</h4>
+                            <p class="text-gray-600 text-sm">Edifício Comercial</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Equipe qualificada e muito atenciosa. Super indico o trabalho de vocês!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOCO PARALLAX DO MEIO (corrigido: section relative + overlay com pointer-events-none) -->
+    <section class="relative py-24 parallax bg-center bg-cover" style="background-image:url('https://i.postimg.cc/vm6x1RJ6/Chat-GPT-Image-3-de-out-de-2025-21-35-43.png'); filter: saturate(1.2) brightness(1.1);">
+        <div class="absolute inset-0 bg-black/50 pointer-events-none"></div>
+        <div class="relative max-w-4xl mx-auto px-4 text-center text-white">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-aos="zoom-in">
+                Confie no nosso trabalho - qualidade, inovação e prazo garantido.
+            </h2>
+            <p class="text-lg mb-8" data-aos="zoom-in" data-aos-delay="300" style="color: #f0f0f0;">
+                A ColorsWork BR transforma seu projeto em realidade com excelência e comprometimento.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4" data-aos="zoom-in" data-aos-delay="600">
+                <a href="https://wa.me/5512992613258" target="_blank" class="btn-secondary text-white px-8 py-4 rounded-full text-lg font-bold">
+                    <i class="fab fa-whatsapp mr-2"></i> Solicitar Orçamento
+                </a>
+                <a href="https://www.instagram.com/colorswork_br/" target="_blank" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-bold">
+                    <i class="fab fa-instagram mr-2"></i> @colorswork_br
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-20">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-[var(--azul-profundo)] text-center" data-aos="fade-up">Fale Conosco</h2>
+            <div class="flex flex-col lg:flex-row gap-8 items-center">
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <p class="text-gray-700 mb-4 text-lg">Rua José Correia da Silva, nº 214 – Pindamonhangaba/SP – CEP 12405-470</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start" data-aos="fade-up" data-aos-delay="300">
+                        <a href="https://wa.me/5512992613258" target="_blank" class="btn-secondary text-white px-8 py-3 rounded-full font-bold">
+                            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                        </a>
+                        <a href="https://www.instagram.com/colorswork_br/" target="_blank" class="btn-primary text-white px-8 py-3 rounded-full font-bold">
+                            <i class="fab fa-instagram mr-2"></i> Instagram
+                        </a>
+                        <a href="mailto:colorsworkbr@gmail.com" class="px-8 py-3 rounded-full font-bold border-2 border-[var(--azul-profundo)] text-[var(--azul-profundo)] hover:bg-[var(--azul-profundo)] hover:text-white transition">
+                            <i class="fas fa-envelope mr-2"></i> E-mail
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2" data-aos="fade-up" data-aos-delay="500">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.684908267481!2d-45.4391459!3d-22.924989999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa5c81820c2e8783b%3A0x100f0887d7a54203!2sColorswork%20br!5e0!3m2!1spt-BR!2sbr!4v1759538751788!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[var(--cinza-escuro)] text-white">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <img src="https://i.postimg.cc/wTFKNwgW/colors-work-br-transparente.png" alt="ColorsWork BR" class="h-20 mx-auto md:mx-0 mb-4">
+                    <p class="max-w-xs mx-auto md:mx-0 text-gray-200">
+                        Transformando projetos em realidade com qualidade, transparência e prazos cumpridos.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Navegação</h3>
+                    <ul class="space-y-2 text-gray-200">
+                        <li><a href="#inicio" class="hover:text-[var(--roxo)] transition">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-[var(--roxo)] transition">Sobre</a></li>
+                        <li><a href="#servicos" class="hover:text-[var(--roxo)] transition">Serviços</a></li>
+                        <li><a href="#portfolio" class="hover:text-[var(--roxo)] transition">Confira Nossos Trabalhos</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Entre em Contato</h3>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/5512992613258" class="flex items-center justify-center md:justify-start hover:text-[var(--roxo)] transition">
+                            <i class="fab fa-whatsapp text-2xl mr-2"></i> (12) 99261-3258
+                        </a>
+                        <a href="https://www.instagram.com/colorswork_br/" class="flex items-center justify-center md:justify-start hover:text-[var(--roxo)] transition">
+                            <i class="fab fa-instagram text-2xl mr-2"></i> @colorswork_br
+                        </a>
+                        <div class="flex items-center justify-center md:justify-start">
+                            <i class="fas fa-envelope text-2xl mr-2"></i> colorsworkbr@gmail.com
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-sm text-gray-300">
+                <p>© 2025 ColorsWork BR - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(a=>{
+            a.addEventListener('click', e=>{
+                const id = a.getAttribute('href');
+                if(id && id !== '#'){
+                    e.preventDefault();
+                    const el = document.querySelector(id);
+                    if(el){
+                        window.scrollTo({top: el.offsetTop - 80, behavior:'smooth'});
+                        document.getElementById('mobile-menu')?.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        const videoCarousel = document.getElementById('video-carousel');
+        document.getElementById('next-video').addEventListener('click', ()=> videoCarousel.scrollBy({left: 360, behavior:'smooth'}));
+        document.getElementById('prev-video').addEventListener('click', ()=> videoCarousel.scrollBy({left: -360, behavior:'smooth'}));
+
+        const portfolioCarousel = document.getElementById('portfolio-carousel');
+        document.getElementById('next-portfolio').addEventListener('click', ()=> portfolioCarousel.scrollBy({left: 420, behavior:'smooth'}));
+        document.getElementById('prev-portfolio').addEventListener('click', ()=> portfolioCarousel.scrollBy({left: -420, behavior:'smooth'}));
+
+        AOS.init({ offset:80, duration:800, once:true });
+    </script>
+
+    <style>
+        #deep-credit{
+            position:fixed;
+            bottom:10px;
+            left:10px;
+            background:rgba(0,0,0,0.7);
+            color:white;
+            padding:6px 10px;
+            border-radius:6px;
+            font-size:11px;
+            z-index:1000;
+            display:flex;
+            align-items:center;
+            gap:4px;
+        }
+        #deep-credit a{color:#90cdf4}
+    </style>
+    <div id="deep-credit">
+        Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="logo" style="height:14px;filter:brightness(0)invert(1);">
+        <a href="https://enzostvs-deepsite.hf.space" target="_blank">DeepSite</a>
+    </div>
+</body>
+</html>
